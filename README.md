@@ -8,7 +8,7 @@
 <img width="512" height="1008" alt="Screenshot 2026-12-17 221143" src="https://github.com/user-attachments/assets/2a4881b5-b77f-4a7e-83ca-1ddc7a4de017" />
 
 ## Menghapus Data Siswa
-<img width="512" height="1008" alt="Screenshot 2026-12-17 221143" src="https://github.com/user-attachments/assets/ca536608-a722-4f47-8133-2e7f8b2eb04f" />
+<img width="532" height="1013" alt="Screenshot 2026-12-17 221155" src="https://github.com/user-attachments/assets/1b8107d7-557e-4183-9f8b-9a1864b617a3" />
 
 ## Data Siswa Berhasil Dihapus
 <img width="526" height="1011" alt="Screenshot 2026-12-17 221208" src="https://github.com/user-attachments/assets/578e9dad-5caa-43d4-9cea-9b44105cfb3e" />
