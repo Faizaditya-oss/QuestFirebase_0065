@@ -215,7 +215,8 @@ private fun BarisDetailData(
 @Composable
 private fun DeleteConfirmationDialog(
     onDeleteConfirm: () -> Unit,
-    onDeleteCancel: () -> Unit
+    onDeleteCancel: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     AlertDialog(
         onDismissRequest = {},
