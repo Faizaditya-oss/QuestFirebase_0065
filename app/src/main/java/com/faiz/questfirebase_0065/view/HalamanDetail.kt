@@ -156,15 +156,45 @@ fun DetailDataSiswa(
             contentColor = MaterialTheme.colorScheme.onPrimaryContainer
         )
     ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(dimensionResource(R.dimen.padding_medium)),
-            verticalArrangement = Arrangement.spacedBy(dimensionResource(R.dimen.padding_medium))
-        ) {
-            BarisDetailData(R.string.nama, siswa.nama)
-            BarisDetailData(R.string.alamat, siswa.alamat)
-            BarisDetailData(R.string.telpon, siswa.telpon)
+        siswa?.let { data ->
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(dimensionResource(id = R.dimen.padding_medium)),
+                verticalArrangement = Arrangement.spacedBy(
+                    dimensionResource(id = R.dimen.padding_medium)
+                )
+            ) {
+                BarisDetailData(
+                    labelResID = R.string.nama,
+                    itemDetail = data.nama,
+                    modifier = Modifier.padding(
+                        horizontal = dimensionResource(
+                            id = R.dimen.padding_medium
+                        )
+                    )
+                )
+
+                BarisDetailData(
+                    labelResID = R.string.alamat,
+                    itemDetail = data.alamat,
+                    modifier = Modifier.padding(
+                        horizontal = dimensionResource(
+                            id = R.dimen.padding_medium
+                        )
+                    )
+                )
+
+                BarisDetailData(
+                    labelResID = R.string.telpon,
+                    itemDetail = data.telpon,
+                    modifier = Modifier.padding(
+                        horizontal = dimensionResource(
+                            id = R.dimen.padding_medium
+                        )
+                    )
+                )
+            }
         }
     }
 }
