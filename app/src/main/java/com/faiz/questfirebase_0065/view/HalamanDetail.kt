@@ -106,7 +106,9 @@ private fun BodyDetailDataSiswa(
             dimensionResource(id = R.dimen.padding_medium)
         )
     ) {
-        var deleteConfirmationRequired by rememberSaveable { mutableStateOf(false) }
+        var deleteConfirmationRequired by rememberSaveable {
+            mutableStateOf(false)
+        }
 
         when (statusUIDetail) {
             is StatusUIDetail.Loading -> LoadingScreen()
