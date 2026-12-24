@@ -61,8 +61,10 @@ fun DetailSiswaScreen(
             val uiState = viewModel.statusUIDetail
             FloatingActionButton(
                 onClick = {
-                    if (uiState is StatusUIDetail.Success && uiState.satusiswa != null) {
-                        navigateToEditItem(uiState.satusiswa.id.toInt())
+                    when (uiState) {
+                        is StatusUIDetail.Success ->
+                            navigateToEditItem(uiState.satusiswa!!.id.toInt())
+                        else -> {}
                     }
                 },
                 shape = MaterialTheme.shapes.medium,
