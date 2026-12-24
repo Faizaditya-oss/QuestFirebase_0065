@@ -11,7 +11,7 @@ import com.faiz.questfirebase_0065.modeldata.UIStateSiswa
 import com.faiz.questfirebase_0065.modeldata.toDataSiswa
 import com.faiz.questfirebase_0065.modeldata.toUiStateSiswa
 import com.faiz.questfirebase_0065.repositori.RepositorySiswa
-import com.faiz.questfirebase_0065.view.route.DestinasiEdit
+import com.faiz.questfirebase_0065.view.route.DestinasiDetail
 import kotlinx.coroutines.launch
 
 class EditViewModel(
