@@ -111,18 +111,20 @@ private fun BodyDetailDataSiswa(
         }
 
         when (statusUIDetail) {
-            is StatusUIDetail.Loading -> LoadingScreen()
-            is StatusUIDetail.Error -> Text(stringResource(R.string.gagal))
-            is StatusUIDetail.Success -> {
-                statusUIDetail.satusiswa?.let { DetailDataSiswa(siswa = it) }
-                OutlinedButton(
-                    onClick = { deleteConfirmationRequired = true },
-                    shape = MaterialTheme.shapes.small,
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Text(stringResource(R.string.delete))
-                }
-            }
+            is StatusUIDetail.Success -> DetailDataSiswa(
+                siswa = statusUIDetail.satusiswa,
+                modifier = Modifier.fillMaxWidth()
+            )
+
+            else -> {}
+        }
+
+        OutlinedButton(
+            onClick = { deleteConfirmationRequired = true },
+            shape = MaterialTheme.shapes.small,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(stringResource(R.string.delete))
         }
 
         if (deleteConfirmationRequired) {
